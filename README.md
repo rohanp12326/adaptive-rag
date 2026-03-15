@@ -560,9 +560,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Dhruv Singhal**
-- GitHub: [@dhruvsinghal09](https://github.com/dhruvsinghal09)
-- Project: [Adaptive RAG](https://github.com/dhruvsinghal09/Adaptive-Rag)
+**Rohan Patil**
+- GitHub: [@rohanp12326](https://github.com/rohanp12326)
+- Project: [Adaptive RAG](https://github.com/rohanp12326/Adaptive-Rag)
 
 ---
 
